@@ -25,7 +25,3 @@ El sistema se estructura en torno a 4 ejes fundamentales:
 4. **Módulo Financiero (`TRANSFERENCIAS`):** Registro de operaciones de compra/venta y préstamos, permitiendo auditar el flujo de dinero entre clubes.
 
 ---
-
-## 📊 Diagrama Entidad-Relación (DER)
-
-> *Nota: Puedes adjuntar aquí la imagen de tu diagrama final.*
